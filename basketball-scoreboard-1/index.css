@@ -1,0 +1,93 @@
+@font-face {
+    font-family: "Cursed Timer";
+    src: url("./CursedTimerUlil.ttf");
+}
+
+body {
+    margin: 0;
+    text-align: center;
+    background: #1B244A;
+}
+
+#top-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+#bottom-container {
+    margin-bottom: 30px;
+}
+
+#home-text, #guest-text {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    margin: 68px 0 0 0;
+}
+
+.number-background {
+    background-color: black;
+    width: 117px;
+    height: 120px;
+    padding: 0 20px 0 18px;
+    margin-top: 21px;
+    margin-bottom: 26px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.score-num {
+    color: #F94F6D;
+    font-size: 90px;
+    font-family: "Cursed Timer";
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+}
+
+.btn-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.score-btn {
+    border: 2px solid #9AABD8;
+    color: black;
+    border-radius: 5px;
+    height: 45px;
+    width: 45px;
+    background: linear-gradient(#1B244A, white);
+    font-family: "Cursed Timer";
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    width: 150px;
+    margin-top: 10px;
+}
+
+.leading-container {
+    display: flex;
+    justify-content: center;
+}
+
+.leading-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 110px;
+    padding-left: 5px;
+    cursor: default;
+}
+
+.winning {
+    background: linear-gradient(green, lightgreen);
+}
+
+.losing {
+    background: linear-gradient(red, pink);
+}

@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="top-container">
+            
+            <div>
+                <h3 id="home-text">HOME</h3>
+                <div class="number-background">
+                    <h1 class="score-num" id="home-pnts">0</h1>
+                </div>
+                <div class="btn-container">
+                    <button class="score-btn" onclick="increasePnts(1, 'home')">+1</button>
+                    <button class="score-btn" onclick="increasePnts(2, 'home')">+2</button>
+                    <button class="score-btn" onclick="increasePnts(3, 'home')">+3</button>
+                </div>
+                <div class="leading-container">
+                    <p class="score-btn leading-logo" id="home-leader">Tied</p>
+                </div>
+            </div>
+            
+            <div>
+                <h3 id="guest-text">GUEST</h3>
+                <div class="number-background">
+                    <h1 class="score-num" id="guest-pnts">0</h1>
+                </div>
+                <div class="btn-container">
+                    <button class="score-btn" onclick="increasePnts(1, 'guest')">+1</button>
+                    <button class="score-btn" onclick="increasePnts(2, 'guest')">+2</button>
+                    <button class="score-btn" onclick="increasePnts(3, 'guest')">+3</button>
+                </div>
+                <div class="leading-container">
+                    <p class="score-btn leading-logo" id="guest-leader">Tied</p>
+                </div>
+            </div>
+
+        </div>
+        <div id="bottom-container">
+            <button class="score-btn reset-btn" onclick="reset()">Reset</button>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
